@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Sora, Inter, JetBrains_Mono } from 'next/font/google';
+import { Sora, Inter } from 'next/font/google';
 import { siteData } from '@/content/site';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
@@ -17,13 +17,6 @@ const inter = Inter({
   subsets: ['latin'],
   weight: ['400', '500', '600'],
   variable: '--font-inter',
-  display: 'swap',
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500'],
-  variable: '--font-jetbrains-mono',
   display: 'swap',
 });
 
@@ -55,7 +48,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${sora.variable} ${inter.variable} ${jetbrainsMono.variable}`}
+      className={`${sora.variable} ${inter.variable}`}
     >
       <body className="min-h-screen flex flex-col bg-bg text-text">
         <a href="#main-content" className="skip-link mono-label">

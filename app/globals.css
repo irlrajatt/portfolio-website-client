@@ -14,6 +14,7 @@
   --brand-bright: #a855f7;
   --brand-soft: #c4b5fd;
   --accent-gradient: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);
+  --font-jetbrains-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
 }
 
 html {
