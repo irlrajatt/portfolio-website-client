@@ -1,21 +1,23 @@
 import type { Metadata } from 'next';
-import { Sora, Inter } from 'next/font/google';
+import localFont from 'next/font/local';
 import { siteData } from '@/content/site';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
 import { MotionProvider } from '@/components/MotionProvider';
 import './globals.css';
 
-const sora = Sora({
-  subsets: ['latin'],
-  weight: ['600', '700'],
+// Fonts are bundled rather than loaded with next/font/google: Google sometimes
+// returns font URLs without a file extension, which crashes the Next.js build.
+const sora = localFont({
+  src: './fonts/sora-latin.woff2',
+  weight: '600 700',
   variable: '--font-sora',
   display: 'swap',
 });
 
-const inter = Inter({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
+const inter = localFont({
+  src: './fonts/inter-latin.woff2',
+  weight: '400 600',
   variable: '--font-inter',
   display: 'swap',
 });
