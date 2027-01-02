@@ -2,25 +2,7 @@
 
 **Tagline:** *Two Creators. One Creative Vision.*
 
-A complete, multi-page, responsive video editing portfolio built with **Next.js 15 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, **Lucide Icons**, and **EmailJS** for **NEFFEX EDITZ** (Tushar and Ankit).
-
----
-
-## Verified Brand Summary
-
-* **Brand:** NEFFEX EDITZ
-* **Team Members:** Tushar & Ankit (Video Editors and Creative Team Members)
-* **Education:** B.Com, Delhi University School of Open Learning (DU SOL) — currently pursuing
-* **Editing Experience:** 2 years each
-* **Confirmed Software:** CapCut
-* **Confirmed Skills:** Reels and Shorts Editing, YouTube Video Editing, Transitions and Effects, Text Animation, Sound Effects, Subtitles and Captions, Storytelling, Commercial Ads
-* **Shared Email:** `neffexofficial001@gmail.com`
-* **Phone / WhatsApp:**
-  * Tushar: `9667150638` (`https://wa.me/919667150638`)
-  * Ankit: `7011852711` (`https://wa.me/917011852711`)
-* **Instagram:** `@tusharr04_` (`https://www.instagram.com/tusharr04_/`)
-
----
+A complete, multi-page, responsive video editing portfolio built with **Next.js 15 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, **Lucide Icons**, and **EmailJS** for **NEFFEX EDITZ**
 
 ## Local Setup
 
